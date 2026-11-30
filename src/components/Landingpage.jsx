@@ -6,7 +6,7 @@ const Landingpage = () => {
 
   return (
     <div className="bg-gray-50 min-w-full">
-        <div className="grid grid-cols-1 md:grid-cols-2 bg-gradient-to-r from-blue-800 via-purple-500 to-pink-500 p-8 items-center gap-8">
+        <div className="bg-gradient-to-br from-blue-500 via-purple to-pink-500 grid grid-cols-1 md:grid-cols-2 md:bg-gradient-to-r from-blue-800 via-purple-500 to-pink-500 p-8 items-center gap-8">
             <div>
                 <p className="text-white">Inspiring a lifelong love of learning</p>
                 <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight">Education is the foundation of a brighter future</h1>

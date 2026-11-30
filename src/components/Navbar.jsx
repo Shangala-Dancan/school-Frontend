@@ -7,8 +7,8 @@ const Navbar = () => {
     <nav className="flex relative items-center justify-between px-8 shadow-sm bg-white">
             <div className="flex text-center items-center gap-3">
                 <span className="h-15 w-15 bg-green-600 justify-center flex items-center p-6 rounded-full m-2 text-white text-4xl font-bold">S</span>
-                <div>
-                <h2 className=" text-gray-800 text-2xl font-bold">My school</h2>
+                <div className="hidden md:block">
+                <h2 className=" text-gray-800 text-2xl font-bold ">My school</h2>
                 <p className="text-sm text-gray-600">Inspiring Curiosity Growing minds</p>
                 </div>
             </div>
