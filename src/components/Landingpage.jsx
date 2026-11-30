@@ -1,53 +1,60 @@
-import React, { useState } from 'react'
+import React from 'react'
 import { Link } from 'react-router-dom';
 
 const Landingpage = () => {
 
-    const [openMenu,setOPenMenu]=useState(false)
+
   return (
     <div className="bg-gray-50 min-w-full">
-
-        <nav className="flex relative items-center justify-between px-8 shadow-sm bg-white mt-2">
-            <div className="flex text-center items-center gap-3">
-                <span className="h-15 w-15 bg-green-600 justify-center flex items-center p-6 rounded-full m-2 text-white text-4xl font-bold">S</span>
-                <div>
-                <h2 className=" text-gray-800 text-2xl font-bold">My school</h2>
-                <p className="text-sm text-gray-600">Inspiring Curiosity Growing minds</p>
-                </div>
-            </div>
-
-            <div className="hidden md:flex items-center gap-6  text-gray-700 font-medium">
-                <Link to="/" >Home</Link>
-                <Link to="/" >About</Link>
-                <Link to="/" >Contact us</Link>
-            </div>
-
-            <button onClick={()=>setOPenMenu(!openMenu)} className="text-gray-800 text-3xl md:hidden"><i className={` bi ${openMenu? "bi-x-lg": "bi-list"}`}></i></button>
-
-            {openMenu&&(
-                <div className="absolute top-full left-0 w-full flex flex-col p-6 gap-4 shadow-md bg-white md:hidden z-50">
-                <Link to="/" onClick={()=>setOPenMenu(false)}>Home</Link>
-                <Link to="/" onClick={()=>setOPenMenu(false)}>About</Link>
-                <Link to="/" onClick={()=>setOPenMenu(false)}>Contact us</Link>
-                </div>
-            )}
-        </nav>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 bg-gray-200 p-8 items-center gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 bg-gradient-to-r from-blue-800 via-purple-500 to-pink-500 p-8 items-center gap-8">
             <div>
-                <p>Inspiring a lifelong love of learning</p>
-                <h1 className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">Education is the foundation of a brighter future</h1>
-                <p className="text-gray-600 mt-6 text-lg leading-relaxed">We provide a supportive learning environment where students discover their potential, develop their skills and grow into tomorrow's leaders.</p>
+                <p className="text-white">Inspiring a lifelong love of learning</p>
+                <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight">Education is the foundation of a brighter future</h1>
+                <p className="text-gray-50 mt-6 text-lg leading-relaxed">We provide a supportive learning environment where students discover their potential, develop their skills and grow into tomorrow's leaders.</p>
 
                 <div className="flex gap-5 mt-8">
-                    <Link className="bg-green-500 text-white rounded-md px-5 py-2">Discover More</Link>
-                    <Link className="border border-green-500 text-white rounded-md px-5 py-2">Get Started</Link>
+                    <Link to="/about" className="bg-green-500 hover:bg-green-800 text-white rounded-md px-5 py-2">Discover More</Link>
+                    <Link className="border border-green-500 text-gray-50 rounded-md px-5 py-2 hover:bg-blue-800">Get Started</Link>
                 </div>
             </div>
 
-            <div className="flex justify-center md:justify-end">
+            <div className="flex justify-center md:justify-end relative">
                 <img src="s.png" alt="" className="rounded-md"/>
+                <div className="absolute inset-0 rounded-md bg-gradient-to-r from-purple-500  via-transparent to-transparent"></div>
+                <div className="absolute inset-0 rounded-md bg-gradient-to-t  from-purple-500 via-transparent to-transparent"></div>
+            
+            
             </div>
+        </div>
+
+        <div className="mt-8 p-8 grid grid-cols-1 md:grid-cols-4">
+            <div className="items-center justify-center flex flex-col border rounded-md p-4 shadow m-4">
+                <span className="bg-green-600 h-14 w-14 rounded-full p-6 flex justify-center items-center text-white text-3xl font-bold">E</span>
+                <h2 className="text-2xl font-semibold text-gray-700">Experienced teachers</h2>
+                <p className="text-sm text-gray-500">Qualify educators who cares</p>
+            </div>
+
+            <div className="items-center justify-center flex flex-col border rounded-md p-4 shadow m-4">
+                <span className="bg-green-600 h-14 w-14 rounded-full p-6 flex justify-center items-center text-white text-3xl font-bold">M</span>
+                <h2 className="text-2xl font-semibold text-gray-700">Mordern Learning</h2>
+                <p className="text-sm text-gray-500">Interactive and engaging lessons</p>
+            </div>
+
+            <div className="items-center justify-center flex flex-col border rounded-md p-4 shadow m-4">
+                <span className="bg-green-600 h-14 w-14 rounded-full p-6 flex justify-center items-center text-white text-3xl font-bold">S</span>
+                <h2 className="text-2xl font-semibold text-gray-700">Safe Environment</h2>
+                <p className="text-sm text-gray-500">Secure environment for your child</p>
+            </div>
+
+            <div className="items-center justify-center flex flex-col border rounded-md p-4 shadow m-4">
+                <span className="bg-green-600 h-14 w-14 rounded-full p-6 flex justify-center items-center text-white text-3xl font-bold">C</span>
+                <h2 className="text-2xl font-semibold text-gray-700">Creative Development</h2>
+                <p className="text-sm text-gray-500">Encoranging Imagination and growth</p>
+            </div>
+        </div>
+
+        <div>
+            
         </div>
     </div>
   )

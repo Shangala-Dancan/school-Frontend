@@ -1,0 +1,35 @@
+import React, { useState } from 'react'
+import { Link } from 'react-router-dom';
+
+const Navbar = () => {
+        const [openMenu,setOPenMenu]=useState(false)
+  return (
+    <nav className="flex relative items-center justify-between px-8 shadow-sm bg-white">
+            <div className="flex text-center items-center gap-3">
+                <span className="h-15 w-15 bg-green-600 justify-center flex items-center p-6 rounded-full m-2 text-white text-4xl font-bold">S</span>
+                <div>
+                <h2 className=" text-gray-800 text-2xl font-bold">My school</h2>
+                <p className="text-sm text-gray-600">Inspiring Curiosity Growing minds</p>
+                </div>
+            </div>
+
+            <div className="hidden md:flex items-center gap-6  text-gray-700 font-medium">
+                <Link to="/" >Home</Link>
+                <Link to="/about" >About</Link>
+                <Link to="/" >Contact us</Link>
+            </div>
+
+            <button onClick={()=>setOPenMenu(!openMenu)} className="text-gray-800 text-3xl md:hidden"><i className={` bi ${openMenu? "bi-x-lg": "bi-list"}`}></i></button>
+
+            {openMenu&&(
+                <div className="absolute top-full left-0 w-full flex flex-col p-6 gap-4 shadow-md bg-white md:hidden z-50">
+                <Link to="/" onClick={()=>setOPenMenu(false)}>Home</Link>
+                <Link to="/about" onClick={()=>setOPenMenu(false)}>About</Link>
+                <Link to="/" onClick={()=>setOPenMenu(false)}>Contact us</Link>
+                </div>
+            )}
+        </nav>
+  )
+}
+
+export default Navbar
