@@ -14,7 +14,7 @@ const Landingpage = () => {
 
                 <div className="flex gap-5 mt-8">
                     <Link to="/about" className="bg-green-500 hover:bg-green-800 text-white rounded-md px-5 py-2">Discover More</Link>
-                    <Link className="border border-green-500 text-gray-50 rounded-md px-5 py-2 hover:bg-blue-800">Get Started</Link>
+                    <Link to="/login" className="border border-green-500 text-gray-50 rounded-md px-5 py-2 hover:bg-blue-800">Get Started</Link>
                 </div>
             </div>
 

@@ -17,6 +17,7 @@ const Navbar = () => {
                 <Link to="/" >Home</Link>
                 <Link to="/about" >About</Link>
                 <Link to="/" >Contact us</Link>
+                <Link to="/login">Login</Link>
             </div>
 
             <button onClick={()=>setOPenMenu(!openMenu)} className="text-gray-800 text-3xl md:hidden"><i className={` bi ${openMenu? "bi-x-lg": "bi-list"}`}></i></button>
@@ -26,6 +27,8 @@ const Navbar = () => {
                 <Link to="/" onClick={()=>setOPenMenu(false)}>Home</Link>
                 <Link to="/about" onClick={()=>setOPenMenu(false)}>About</Link>
                 <Link to="/" onClick={()=>setOPenMenu(false)}>Contact us</Link>
+                <Link to="/login" onClick={()=>setOPenMenu(false)}>Login</Link>
+
                 </div>
             )}
         </nav>
