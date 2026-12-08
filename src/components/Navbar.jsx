@@ -1,8 +1,21 @@
-import React, { useState } from 'react'
-import { Link } from 'react-router-dom';
+import React, { useContext, useState } from 'react'
+import { Link, useNavigate } from 'react-router-dom';
+import { AuthContext } from './context/AuthContext';
 
 const Navbar = () => {
         const [openMenu,setOPenMenu]=useState(false)
+
+        const {user,Logout,token} =useContext(AuthContext);
+
+
+        const navigate=useNavigate();
+
+        const HandleLogout=()=>{
+            Logout();
+            setOPenMenu(false);
+        }
+
+
   return (
     <nav className="flex relative items-center justify-between px-8 shadow-sm bg-white">
             <div className="flex text-center items-center gap-3">
@@ -17,7 +30,15 @@ const Navbar = () => {
                 <Link to="/" >Home</Link>
                 <Link to="/about" >About</Link>
                 <Link to="/" >Contact us</Link>
-                <Link to="/login">Login</Link>
+                {user&&token?(
+                    <>
+                    <span className="text-green-600 font-semibold">Hello, {user.first_name}</span>
+                    <button onClick={HandleLogout} className="bg-red-500 rounded-sm px-5 py-2  text-sm text-white ">Logout</button>
+
+                    </>
+
+                ):<Link to="/login">Login</Link>}
+                
             </div>
 
             <button onClick={()=>setOPenMenu(!openMenu)} className="text-gray-800 text-3xl md:hidden"><i className={` bi ${openMenu? "bi-x-lg": "bi-list"}`}></i></button>
