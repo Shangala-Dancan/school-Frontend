@@ -5,12 +5,12 @@ import Landingpage from './components/Landingpage';
 import 'bootstrap-icons/font/bootstrap-icons.css'
 import About from './components/About';
 import Navbar from './components/Navbar';
-import Login from './components/Login';
-import Signup from './components/Signup';
+import Signup from './components/auth/Signup';
 import { AuthProvider } from './components/context/AuthContext';
 import StudentDashboard from './components/student/StudentDashboard';
 import ProtectedRoute from './components/context/ProtectedRoute';
 import StudentLayout from './components/student/StudentLayout';
+import Login from './components/auth/Login';
 
 function App() {
 
